@@ -1,0 +1,10 @@
+{
+  "face_threshold": 90,
+  "mid_threshold": 85,
+  "overtime_hours": 24,
+  "expire_hours": 72,
+  "proxy_ttl_minutes": 10,
+  "max_fail_times": 3,
+  "lock_minutes": 5,
+  "station_name": "智递驿站·阳光社区站"
+}
